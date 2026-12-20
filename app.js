@@ -533,7 +533,7 @@ const SYNC = {
   },
   async arbeit() {
     const stand = this.stand, { login, branch } = await this.pruefen(this.token), basis = `/repos/${login}/${this.REPO}`;
-    const schreibe = (pfad, content, sha) => this.ruf(`${basis}/contents/${pfad}`, { method: "PUT", body: JSON.stringify({ message: "Astwerk", content, branch, ...(sha ? { sha } : {}) }) });
+    const schreibe = (pfad, content, sha) => this.ruf(`${basis}/contents/${pfad}`, { method: "PUT", body: JSON.stringify({ message: "Astwerk", content, ...(sha ? { sha } : {}) }) });
     // 1. Stand holen und zusammenführen, 2. Fotos hochladen, 3. Daten hochladen, 4. fehlende Fotos holen
     let fern = await this.holen(basis, branch);
     for (let versuch = 0; ; versuch++) {
