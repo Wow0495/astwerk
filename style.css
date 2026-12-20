@@ -19,7 +19,8 @@ a{color:var(--glut)}
 button,input,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--glut);outline-offset:2px}
-main{outline:none;max-width:1100px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 20px 40px}
+main:focus-visible{outline:none}
+main{max-width:1100px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 20px 40px}
 body.mitnav main{padding-bottom:calc(var(--nav) + 48px)}
 svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .kopf{display:flex;align-items:center;gap:12px;margin-bottom:16px}
